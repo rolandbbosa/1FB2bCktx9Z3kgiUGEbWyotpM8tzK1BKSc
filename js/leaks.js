@@ -19,7 +19,7 @@ let leakVideoAdSkipTimeout = null;
 let leakVideoAdPlayingListener = null;
 const LEAK_MAX_FILE_SIZE = 32 * 1024 * 1024;
 const LEAK_MAX_VIDEO_SIZE = 100 * 1024 * 1024;
-const IMGBB_API_KEY = 'b104f553cace3645d1868c4bedc8f20b';
+const IMGBB_API_KEY = 'e9601e97914abec5402ccf398105f258';
 const VIDEO_UPLOAD_API_URL = 'https://video-upload-api.bbosamoney.workers.dev';
 const realtimeDb = firebase.database();
 
